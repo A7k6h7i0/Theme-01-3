@@ -2,6 +2,7 @@ import { motion, AnimatePresence, type Variants } from 'framer-motion'
 import { useLocation } from 'react-router-dom'
 import { Header } from './Header'
 import { Footer } from './Footer'
+import { ScrollToTop } from './ScrollToTop'
 import { CustomCursor } from '@/components/ui/CustomCursor'
 
 interface LayoutProps {
@@ -19,6 +20,7 @@ export function Layout({ children }: LayoutProps) {
 
   return (
     <>
+      <ScrollToTop />
       <CustomCursor />
       <Header />
       <AnimatePresence mode="wait">
